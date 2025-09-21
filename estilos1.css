@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container
+{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+h1
+{
+    margin-bottom:40px;
+    font-family: sans-serif;
+}
+.switch
+{
+    position: relative;
+    display: inline-block;
+    width: 55px;
+    height: 30px;
+    margin: 0 9px;
+ }
+
+ .slider
+ {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: .4s;
+    border-radius: 25px;
+ }
+ .switch input {display:none}
+ .slider:before
+{
+    position: absolute;
+    content: "";
+    height: 25px;
+    width: 25px;
+    left: 5px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 25px;
+}
+input:checked + .slider
+{
+    background-color: #27ff6b;
+}
+input:checked + .slider:before
+{
+transform: translate(20px);
+}
+/*el siguiente cod es para ociltar columnas de la tabla "NO FUNCIONA"
+@media (max-width: 768px) {
+	.tabla col:nth-child(1), .tabla col:nth-child(2) {
+	  display: none;
+	}
+  }
+*/
+.custom-input {
+    width: 80px;
+    height: 20px;
+    padding: 10px;
+    border: 2px solid #000;
+    box-sizing: border-box;
+}
+
+.large_input {
+    width: 180px;
+}
+/* Estilo específico para la planilla de evaluación */
+.tabla-evaluacion {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 20px auto;
+    font-size: 14px;
+    text-align: center;
+}
+
+.tabla-evaluacion th, 
+.tabla-evaluacion td {
+    border: 1px solid #444;
+    padding: 8px 12px;
+    vertical-align: middle;
+}
+
+.tabla-evaluacion th {
+    background-color: #f5f5f5;
+    font-weight: bold;
+}
+
+.tabla-evaluacion tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+.tabla-evaluacion tr:hover {
+    background-color: #e0f7fa;
+}

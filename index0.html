@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+	<link href="estilos1.css" rel="stylesheet" type="text/css">
+	<link rel="stylesheet" href="estilos.css">
+	
+	<title>Slider Nav</title>
+	<style>
+        /* Agrega estilos CSS aquí */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        #menu {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .secciones {
+            margin-top: 60px; /* Ajusta este valor según la altura del menú */
+        }
+
+        .seccion {
+            padding-top: 20px;
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .tabla {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .tabla th,
+        .tabla td {
+            border: 1px solid #e03131;
+            padding: 8px;
+            text-align: center;
+        }
+
+        .tabla th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+	
+	<div class="hero" id="hero">
+		<h2>VALORADOR DE ANTECEDENTES PROFESIONALES</h2>
+		<h2></h2>
+		<p>Software de calidad</p>
+	</div>
+
+	<nav id="menu">
+		<a href="#0"><img src="img/0.jpg" alt=""></a>
+		<a href="#1">1-Docente_i<img src="img/1.jpg" alt=""></a>
+		<a href="#2">2-Tribunal<img src="img/2.jpg" alt=""></a>
+		<a href="#3">3-Evaluar<img src="img/3.jpg" alt=""></a>
+		<a href="#4">4-Actas<img src="img/4.jpg" alt=""></a>
+		<a href="#5">5-Protocolos<img src="img/5.jpg" alt=""></a>
+		<span class="indicador" id="indicador"></span>
+	</nav>
+
+	<div class="secciones">
+		<div class="seccion" id="1">
+			<div class="card">
+				<h1>Docentes inscriptos</h1>				
+				<p> Seccion para inscribir docentes </p>
+				
+			</div>
+		</div>
+
+		<div class="seccion" id="2">
+			<div class="card">
+				<h1>Sección 2</h1>				
+				<p> Seccion de Tribunal  </p>
+				<h6>Valorador 1 </h6>
+                        <input type="text" class="form-control mb-3" name="apellido" placeholder="Apellido">
+                        <input type="text" class="form-control mb-3" name="nombre" placeholder="Nombre">
+                        <input type="text" class="form-control mb-3" name="dni" placeholder="DNI">
+                        <br>
+                        <h6>Valorador 2</h6>
+                        <input type="text" class="form-control mb-3" name="apellido" placeholder="Apellido">
+                        <input type="text" class="form-control mb-3" name="nombre" placeholder="Nombre">
+                        <input type="text" class="form-control mb-3" name="dni" placeholder="DNI">
+                        <br>
+                        <h6>Valorador 3 </h6>
+                        <input type="text" class="form-control mb-3" name="apellido" placeholder="Apellido">
+                        <input type="text" class="form-control mb-3" name="nombre" placeholder="Nombre">
+                        <input type="text" class="form-control mb-3" name="dni" placeholder="DNI">
+                        <br>
+                        <input type="submit" class="btn btn-primary">
+			</div>
+			
+
+		</div>
+
+		<div class="seccion" id="3">
+			<div class="card">
+				<h1>Sección 3</h1>
+				<p> Seccion de Docente </p>
+				<input type="text" class="form-control mb-3" name="apellido" placeholder="Apellido">
+				<input type="text" class="form-control mb-3" name="nombre" placeholder="Nombre">
+				<input type="text" class="form-control mb-3" name="dni" placeholder="DNI">
+				
+			</div>
+		</div>
+
+		<div class="seccion" id="4">
+			<div class="card">
+				<h1>Sección 4</h1>
+				<p> Formulario para CRUD Actas </p>
+			</div>
+		</div>
+
+		<div class="seccion" id="5">
+			<div class="card">
+				<h1>Sección 5</h1>
+				<p> Formulario para CRUD Protocolos </p>
+				
+			</div>
+		</div>
+	</div>
+</div>
+	<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+	<link href="estilos1.css" rel="stylesheet" type="text/css">
+	<link rel="stylesheet" href="estilos.css">
+	
+	<title>Slider Nav</title>
+	<style>
+        /* Agrega estilos CSS aquí */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        #menu {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .secciones {
+            margin-top: 60px; /* Ajusta este valor según la altura del menú */
+        }
+
+        .seccion {
+            padding-top: 20px;
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .tabla {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .tabla th,
+        .tabla td {
+            border: 1px solid #e03131;
+            padding: 8px;
+            text-align: center;
+        }
+
+        .tabla th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+	
+
+	<nav id="menu">
+		<a href="#1"><img src="img/0.jpg" alt=""></a>
+		<a href="#1">1-Docente_i<img src="img/1.jpg" alt=""></a>
+		<a href="#2">2-Tribunal<img src="img/2.jpg" alt=""></a>
+		<a href="#3">3-Evaluar<img src="img/3.jpg" alt=""></a>
+		<a href="#4">4-Actas<img src="img/4.jpg" alt=""></a>
+		<a href="#5">5-Protocolos<img src="img/5.jpg" alt=""></a>
+		<span class="indicador" id="indicador"></span>
+	</nav>
+
+	<div class="secciones">
+		<div class="seccion" id="1">
+			<div class="card">
+				<form method="post" action="insertar_datos_planilla.php">
+				<h1>Sección 1</h1>
+					<table class="tabla" border="1px solid black">
+						<thead>
+							<tr>
+								<th>Cod_Item</th>
+								<th>Aplica</th>
+								<th>Descripción Titulo</th>
+								<th>Puntos</th>
+								<th>Cantidad</th>
+								<th>Total_Item</th>
+								<th>Total_Sección</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<td height="40">1.1</td>						
+								<td ><label class="switch" style="text-align: center; vertical-align: middle;">
+									<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+									<span class="slider"></span>
+									</label>
+								</td>
+								<td style="text-align: center; vertical-align: middle;">
+									Título de Nivel Superior de 4 (cuatro) años o mas. 
+								</td>
+								<td class="puntos" style="text-align: center; vertical-align: middle;">9</td>
+								<td><p>Cantidad</p><input type="number" name="cantidad" class="custom-input cantidad-input"></td>
+								<td class="total-item"></td>
+								<td id="total-seccion" style="text-align: bottom;" rowspan="13"></td>
+							</tr>
+							<tr>
+								<td height="40">1.2</td>
+								<td><label class="switch" style="text-align: center; vertical-align: middle;">
+									<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+									<span class="slider"></span>
+								    </label>          
+								</td>
+								<td style="text-align: center; vertical-align: middle;">
+									Título de Nivel Superior de Bibliotecario de 3 años para la Tecnicatura Superior en bibliotecología
+								</td>
+								<td class="puntos" style="text-align: center; vertical-align: middle;">
+									7
+								</td>
+								<td><p>Cantidad</p><input type="number" name="cantidad" class="custom-input cantidad-input"></td>
+								<td class="total-item"></td>
+								
+							</tr>
+							<tr>
+								<td height="40">1.3</td>
+								<td><label class="switch" style="text-align: center; vertical-align: middle;">
+									<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+									<span class="slider"></span>
+								    </label>          
+								</td>
+								<td style="text-align: center; vertical-align: middle;">
+									Título de Fruticultor Enólogo de la Escuela de Enología y Frutihorticultura hasta el año 1996 para las Tecnicaturas en: Enología Frutihorticultura y en Gestón de la Producción Agropecuaria y Agroindustrial. </td>
+								<td class="puntos" style="text-align: center; vertical-align: middle;">7</td>
+								<td><p>Cantidad</p><input type="number" name="cantidad" class="custom-input cantidad-input"></td>
+								<td class="total-item"></td>
+							
+								
+							</tr>
+							<tr>
+								<td colspan="2" height="40">1.4</td>
+								<td colspan="4" style="text-align: center; vertical-align: middle;">
+									Título de Postgrado (reconocido por la CONEAU y relacionado con la carrera) 
+								 </td>
+								
+								
+							</tr>
+							<tr>
+								<td height="40">1.4.1</td>
+								<td><label class="switch"style="text-align: center; vertical-align: middle;">
+									<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+									<span class="slider"></span>
+								    </label>
+								</td>
+								<td style="text-align: center; vertical-align: middle;">Doctorado </td>
+								<td class="puntos" style="text-align: center; vertical-align: middle;">4</td>
+								<td><p>Cantidad</p><input type="number" name="cantidad" class="custom-input cantidad-input"></td>
+								<td class="total-item"></td>
+								
+							
+							</tr>
+							<tr>
+								<td height="40">1.4.2</td>
+								<td><label class="switch"style="text-align: center; vertical-align: middle;">
+									<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+									<span class="slider"></span>
+									</label>         
+								</td>
+								<td style="text-align: center; vertical-align: middle;">Maestría</td>
+								<td class="puntos" style="text-align: center; vertical-align: middle;">3</td>
+								<td><p>Cantidad</p><input type="number" name="cantidad" class="custom-input cantidad-input"></td>
+								<td class="total-item"></td>
+								
+								
+							</tr>
+							<tr>
+								<td height="40">1.4.3</td>
+								<td><label class="switch"style="text-align: center; vertical-align: middle;">
+									<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+									<span class="slider"></span>
+								    </label>         
+								</td>
+								<td style="text-align: center; vertical-align: middle;">Especialización</td>
+								<td class="puntos" style="text-align: center; vertical-align: middle;">1.5</td>
+								<td><p>Cantidad</p><input type="number" name="cantidad" class="custom-input cantidad-input"></td>
+								<td class="total-item"></td>
+							
+								
+							</tr>
+							<tr>
+								<td height="40">1.4.4</td>
+								<td><label class="switch"style="text-align: center; vertical-align: middle;">
+									<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+									<span class="slider"></span>
+								  </label>         
+								</td>
+								<td style="text-align: center; vertical-align: middle;">Diplomatura (sólo se aceptará uno por año, con presentación de Certificado Analítico y Especificación de la fecha en la que se cursó)</td>
+								<td class="puntos" style="text-align: center; vertical-align: middle;">1</td>
+								<td><p>Cantidad</p><input type="number" name="cantidad" class="custom-input cantidad-input"></td>
+								<td class="total-item"></td>
+								
+								
+							</tr>
+							<tr>
+								<td colspan="2" height="40">1.5</td>
+								<td colspan="4" style="text-align: center; vertical-align: middle;">
+									Otros Títulos 
+								 </td>
+								
+								
+							</tr>
+							<tr>
+								<td height="40">1.5.1</td>
+								<td><label class="switch"style="text-align: center; vertical-align: middle;">
+									<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+									<span class="slider"></span>
+								    </label>         
+								</td>
+								<td style="text-align: center; vertical-align: middle;">Título de Grado universitario relacionado con la Educación </td>
+								<td class="puntos" style="text-align: center; vertical-align: middle;">2</td>
+								<td><p>Cantidad</p><input type="number" name="cantidad" class="custom-input cantidad-input"></td>
+								<td class="total-item"></td>
+								
+								
+							</tr>
+							<tr>
+								<td height="40">1.5.2</td>
+								<td><label class="switch"style="text-align: center; vertical-align: middle;">
+									<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+									<span class="slider"></span>
+								    </label>         
+								</td>
+								<td style="text-align: center; vertical-align: middle;">Título de Grado universitario relacionado con la Educación</td>
+								<td class="puntos" style="text-align: center; vertical-align: middle;">2</td>
+								<td><p>Cantidad</p><input type="number" name="cantidad" class="custom-input cantidad-input"></td>
+								<td class="total-item"></td>
+							
+							
+							</tr>
+							<tr>
+								<td height="40">1.5.3</td>
+								<td><label class="switch"style="text-align: center; vertical-align: middle;">
+									<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+									<span class="slider"></span>
+								    </label>         
+								</td>
+								<td style="text-align: center; vertical-align: middle;">Título de Técnico superior relacionado a la carrera y al espacio curricular. </td>
+								<td class="puntos" style="text-align: center; vertical-align: middle;">1.5</td>
+								<td><p>Cantidad</p><input type="number" name="cantidad" class="custom-input cantidad-input"></td>
+								<td class="total-item"></td>
+							
+							
+							</tr>
+							<tr>
+								<td height="40">1.5.4</td>
+								<td><label class="switch"style="text-align: center; vertical-align: middle;">
+									<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+									<span class="slider"></span>
+								    </label>         
+								</td>
+								<td style="text-align: center; vertical-align: middle;">Título de Técnico superior relacionado a la carrera y al espacio curricular.</td>
+								<td class="puntos" style="text-align: center; vertical-align: middle;">0.5</td>
+								<td><p>Cantidad</p><input type="number" name="cantidad" class="custom-input cantidad-input"></td>
+								<td class="total-item"></td>
+						
+								
+							</tr>
+						</tbody>
+				</table>
+				<br><br>
+				<table class="tabla" border="1px solid black">
+					<thead>
+						<tr>
+							<th>Cod_Item</th>
+							<th>Aplica</th>
+							<th>Descripción Antecedentes</th>
+							<th colspan="3">Puntos</th>
+							<th colspan="3">Cantidad</th>
+							<th>Total_Item</th>
+							<th>Total_Sección</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td colspan="2" height="40">2.1</td>						
+							
+							<td colspan="9" style="text-align: center; vertical-align: middle;">
+								Antecedentes Docentes
+							</td>
+						</tr>
+						<tr>
+							<td height="40">2.1.1</td>
+							<td><label class="switch" style="text-align: center; vertical-align: middle;">
+								<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+								<span class="slider"></span>
+								</label>          
+							</td>
+							<td style="text-align: center; vertical-align: middle;">
+								Antigüedad en el espacio curricular o equivalente en el Nivel Superior Técnico
+							</td>
+							<td colspan="3" class="puntos1" style="text-align: center; vertical-align: middle;">
+								0.25 por año
+							</td>
+							<td colspan="3"><p>Cantidad</p><input type="number" name="cantidad1" value="" class="custom-input cantidad1-input"></td>
+							
+							<td> </td>
+							<td> </td>
+						</tr>
+						<tr>
+							<td height="40">2.1.2 </td>
+							<td><label class="switch" style="text-align: center; vertical-align: middle;">
+								<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+								<span class="slider"></span>
+								</label>          
+							</td>
+							<td style="text-align: center; vertical-align: middle;">
+								Antigüedad en otros espacios curriculares del Nivel Superior Técnico
+							</td>
+							<td colspan="3" style="text-align: center; vertical-align: middle;"> 0.10 por año</td>
+							<td colspan="3"><p>Cantidad</p><input type="number" name="cantidad" value="" class="custom-input"></td>
+							<td> </td>
+							<td> </td>
+						</tr>
+						<tr>
+							<td height="40">2.1.3 </td>
+							<td><label class="switch"style="text-align: center; vertical-align: middle;">
+								<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+								<span class="slider"></span>
+								</label>
+							</td>
+							<td style="text-align: center; vertical-align: middle;">Antigüedad en otros espacios curriculares del Nivel Superior </td>
+							<td colspan="3" style="text-align: center; vertical-align: middle;">0.05 por año </td>
+							<td colspan="3"><p>Cantidad</p><input type="number" name="cantidad" value="" class="custom-input"></td>
+							<td> </td>
+							<td> </td>
+						</tr>
+						<tr>
+							<td height="40">2.1.4 </td>
+							<td><label class="switch"style="text-align: center; vertical-align: middle;">
+								<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+								<span class="slider"></span>
+								</label>
+							</td>
+							<td style="text-align: center; vertical-align: middle;">Antigüedad como Profesor titular en cátedras universitarias afines al espacio curricular. </td>
+							<td colspan="3" style="text-align: center; vertical-align: middle;"> 0.10 por año</td>
+							<td colspan="3"><p>Cantidad</p><input type="number" name="cantidad" value="" class="custom-input"></td>
+							<td> </td>
+							<td> </td>
+						</tr>
+						<tr>
+							<td height="40">2.1.5 </td>
+							<td><label class="switch"style="text-align: center; vertical-align: middle;">
+								<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+								<span class="slider"></span>
+								</label>         
+							</td>
+							<td style="text-align: center; vertical-align: middle;">Antigüedad como profesor adjunto, asociado y/o JTP en cátedras universitarias afines al espacio curricular. </td>
+							<td colspan="3" style="text-align: center; vertical-align: middle;">0.05 por año </td>
+							<td colspan="3"><p>Cantidad</p><input type="number" name="cantidad" value="" class="custom-input"></td>
+							
+							<td> </td>
+							<td> </td>
+						</tr>
+						<tr>
+							<td colspan="2" height="40">2.1.6 </td>
+							
+							<td  colspan="6" style="text-align: center; vertical-align: middle;">
+								Capacitación recibida: Cursos, seminarios, jornadas, etc. Que estén directamente vinculados al espacio curricular y a la carrera, realizada en los últimos 5 años.
+							 </td>
+						</tr>
+						<tr>
+							<td height="40">2.1.6.1</td>
+							<td><label class="switch"style="text-align: center; vertical-align: middle;">
+								<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+								<span class="slider"></span>
+								</label>         
+							</td>
+							<td style="text-align: center; vertical-align: middle;">Cursos del Programa ENFOCO: </td>
+							<td colspan="3" style="text-align: center; vertical-align: middle;">: 0.35 por curso, etc. </td>
+							<td colspan="3"><p>Cantidad</p><input type="number" name="cantidad" value="" class="custom-input"></td>
+							
+							<td> </td>
+							<td> </td>
+						</tr>
+						<tr>
+							<td height="40">2.1.6.2 </td>
+							<td><label class="switch"style="text-align: center; vertical-align: middle;">
+								<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+								<span class="slider"></span>
+								</label>         
+							</td>
+							<td style="text-align: center; vertical-align: middle;"> Con evaluación, con un mínimo de 30 hs: </td>
+							<td colspan="3" style="text-align: center; vertical-align: middle;"> 0.25 por curso, etc.</td>
+							<td colspan="3"><p>Cantidad</p><input type="number" name="cantidad" value="" class="custom-input"></td>
+							<td> </td>
+							<td> </td>
+						</tr>
+						<tr>
+							<td height="40">2.1.6.3</td>
+							<td><label class="switch"style="text-align: center; vertical-align: middle;">
+								<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+								<span class="slider"></span>
+								</label>         
+							</td>
+							<td style="text-align: center; vertical-align: middle;">Con evaluación, con menos de 30 hs: </td>
+							<td colspan="3" style="text-align: center; vertical-align: middle;">0.15 por curso, etc.</td>
+							<td colspan="3"><p>Cantidad</p><input type="number" name="cantidad" value="" class="custom-input"></td>
+							
+							<td> </td>
+							<td> </td>
+						</tr>
+						<tr>
+							<td height="40">2.1.6.4</td>
+							<td><label class="switch"style="text-align: center; vertical-align: middle;">
+								<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+								<span class="slider"></span>
+								</label>         
+							</td>
+							<td style="text-align: center; vertical-align: middle;">Con evaluación, donde se detallan días y no horas:</td>
+							<td colspan="3" style="text-align: center; vertical-align: middle;">0.15 por curso, etc. </td>
+							<td colspan="3"><p>Cantidad</p><input type="number" name="cantidad" value="" class="custom-input"></td>
+							
+							<td> </td>
+							<td> </td>
+						</tr>
+						<tr>
+							<td height="40">2.1.6.5</td>
+							<td><label class="switch"style="text-align: center; vertical-align: middle;">
+								<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+								<span class="slider"></span>
+								</label>         
+							</td>
+							<td style="text-align: center; vertical-align: middle;">Sin evaluación, con un mínimo de 30 hs:</td>
+							<td colspan="3" style="text-align: center; vertical-align: middle;">0.15 por curso, etc.</td>
+							<td colspan="3"><p>Cantidad</p><input type="number" name="cantidad" value="" class="custom-input"></td>
+			
+							<td> </td>
+							<td> </td>
+						</tr>
+						<tr>
+							<td height="40">2.1.6.6</td>
+							<td><label class="switch"style="text-align: center; vertical-align: middle;">
+								<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+								<span class="slider"></span>
+								</label>         
+							</td>
+							<td style="text-align: center; vertical-align: middle;">Sin evaluación con menos de 30 hs o sin especificar las horas:</td>
+							<td colspan="3" style="text-align: center; vertical-align: middle;">0.05 por curso, etc.</td>
+							<td colspan="3"><p>Cantidad</p><input type="number" name="cantidad" value="" ></td>
+							
+							<td> </td>
+							<td> </td>
+						</tr>
+						<tr>
+							<td height="40">2.1.6.7</td>
+							<td><label class="switch"style="text-align: center; vertical-align: middle;">
+								<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+								<span class="slider"></span>
+								</label>         
+							</td>
+							<td style="text-align: center; vertical-align: middle;">Sin evaluación, donde se detallan día y no horas:</td>
+							<td colspan="3" style="text-align: center; vertical-align: middle;">0.10 por curso, etc.</td>
+							<td colspan="3"><p>Cantidad</p><input type="number" name="cantidad" value="" ></td>
+							
+							<td> </td>
+							<td> </td>
+						</tr>
+						<tr>
+							<td height="40">2.1.7</td>
+							<td><label class="switch"style="text-align: center; vertical-align: middle;">
+								<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+								<span class="slider"></span>
+								</label>         
+							</td>
+							<td style="text-align: center; vertical-align: middle;">Expositor y/o autor de trabajos presentados en congresos, simposios, etc, directamente vinculados al espacio curricular y a la carrera, en los últimos 5 años.</td>
+							<td colspan="3" style="text-align: center; vertical-align: middle;">0.70 por cada uno</td>
+							<td colspan="3"><p>Cantidad</p><input type="number" name="cantidad" value="" ></td>
+							
+							<td> </td>
+							<td> </td>
+						</tr>
+						<tr>
+							<td height="40">2.1.8</td>
+							<td><label class="switch"style="text-align: center; vertical-align: middle;">
+								<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+								<span class="slider"></span>
+								</label>         
+							</td>
+							<td style="text-align: center; vertical-align: middle;">Publicaciones relacionadas al espacio curricular y a la carrera, de los últimos 5 años.</td>
+							<td colspan="2" style="text-align: center; vertical-align: middle;">Con referato: 1 por cada una.</td>
+							<td style="text-align: center; vertical-align: middle;">Sin referato: 0.25 por cada una.</td>
+							<td><p>Cantidad</p><input type="number" name="cantidad" value="" ></td>
+							<td> <p>Horas</p> <input type="number" name="horareloj" value="horareloj" class="custom-input"> </td>
+							<td></td>
+							<td> </td>
+							<td> </td>
+						</tr>
+						<tr>
+							<td height="40">2.1.9</td>
+							<td><label class="switch"style="text-align: center; vertical-align: middle;">
+								<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+								<span class="slider"></span>
+								</label>         
+							</td>
+							<td style="text-align: center; vertical-align: middle;">Participación en la elaboración de diseños curriculares de carreras de Nivel Superior Técnico en los últimos 5 años</td>
+							<td colspan="3" style="text-align: center; vertical-align: middle;">1 por participación</td>
+							<td colspan="3"><p>Cantidad</p><input type="number" name="cantidad" value="" ></td>
+					
+							<td> </td>
+							<td> </td>
+						</tr>
+						<tr>
+							<td height="40">2.1.10</td>
+							<td><label class="switch"style="text-align: center; vertical-align: middle;">
+								<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+								<span class="slider"></span>
+								</label>         
+							</td>
+							<td style="text-align: center; vertical-align: middle;">Investigación aplicada , relacionada con el espacio curricular y la carrera, realizada en los últimos 5 años.</td>
+							<td colspan="3" style="text-align: center; vertical-align: middle;">2 por investigación</td>
+							<td colspan="3"><p>Cantidad</p><input type="number" name="cantidad" value="" ></td>
+							
+							<td> </td>
+							<td> </td>
+						</tr>
+						<tr>
+							<td height="40">2.1.11</td>
+							<td><label class="switch"style="text-align: center; vertical-align: middle;">
+								<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+								<span class="slider"></span>
+								</label>         
+							</td>
+							<td style="text-align: center; vertical-align: middle;">Jurado y/o ceedor de Concursos en I.S.F.T a partir del 2016</td>
+							<td colspan="3" style="text-align: center; vertical-align: middle;">0.05 por Actuación</td>
+							<td colspan="3"><p>Cantidad</p><input type="number" name="cantidad" value="" ></td>
+					
+							<td> </td>
+							<td> </td>
+						</tr>
+						<tr>
+							<td height="40">2.1.12</td>
+							<td><label class="switch"style="text-align: center; vertical-align: middle;">
+								<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+								<span class="slider"></span>
+								</label>         
+							</td>
+							<td style="text-align: center; vertical-align: middle;">Becas, Premios relacionados con el espacio curricular y con la carrera, realizados en los últimos 5 años.</td>
+							<td style="text-align: center; vertical-align: middle;">Internacionales: 0.20</td>
+							<td style="text-align: center; vertical-align: middle;">Nacionales: 0.10</td>
+							<td style="text-align: center; vertical-align: middle;">Provinciales y/o municipales: 0.05</td>
+							<td><p>Cantidad</p><input type="number" name="cantidad" value="" ></td>
+							<td> <p>Horas</p> <input type="number" name="horareloj" value="horareloj" class="custom-input"> </td>
+							<td></td>
+							<td> </td>
+							<td> </td>
+						</tr>
+						<tr>
+							<td colspan="2" height="40">2.2</td>
+							
+							<td colspan="6" style="text-align: center; vertical-align: middle;">
+								Antecedentes laborales relacionados con el espacio curricular y la carrera (Será obligatorio presentar certificaciones que acrediten fehacientemente estos antecedentes, con aclaración de las funciones cumplidas)
+							</td>
+							
+						</tr>
+						<tr>
+							<td height="40">2.2.1</td>
+							<td><label class="switch"style="text-align: center; vertical-align: middle;">
+								<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+								<span class="slider"></span>
+								</label>         
+							</td>
+							<td style="text-align: center; vertical-align: middle;">Antecedentes en empresas PyMEs, organismos del Estado no mayor a 15 años a la fecha de postiulación.</td>
+							<td colspan="3" style="text-align: center; vertical-align: middle;">0.5 por año de actividad</td>
+							<td colspan="3"><p>Cantidad</p><input type="number" name="cantidad" value="" ></td>
+						
+							<td> </td>
+							<td> </td>
+						</tr>
+						<tr>
+							<td height="40">2.2.2</td>
+							<td><label class="switch"style="text-align: center; vertical-align: middle;">
+								<input class="aplica-switch" type="checkbox" value="1" name="aplica">
+								<span class="slider"></span>
+								</label>         
+							</td>
+							<td style="text-align: center; vertical-align: middle;">
+							    Antecedentes en empresas PyMEs, y/o emprendimientos propios no mayor a 15 años a la fecha de postulación (deberá presentar constancia de inscripción en AFIP y DGR, de fecha actualizada al momento del concurso).
+							</td>
+							<td colspan="3" style="text-align: center; vertical-align: middle;">1 por año de actividad.</td>
+							<td colspan="3"><p>Cantidad</p><input type="number" name="cantidad" value="" ></td>
+							<td> </td>
+							<td> </td>
+						</tr>
+					</tbody>
+				</table>
+				<script src="calculo.js"></script>
+				<script src="calculo2.js"></script>
+				<input type="submit" value="Enviar">
+			</form>
+			
+				
+			</div>
+		</div>
+
+		<div class="seccion" id="2">
+			<div class="card">
+				<h1>Sección 2</h1>				
+				<p> Seccion de Tribunal  </p>
+				<h6>Valorador 1 </h6>
+                        <input type="text" class="form-control mb-3" name="apellido" placeholder="Apellido">
+                        <input type="text" class="form-control mb-3" name="nombre" placeholder="Nombre">
+                        <input type="text" class="form-control mb-3" name="dni" placeholder="DNI">
+                        <br>
+                        <h6>Valorador 2</h6>
+                        <input type="text" class="form-control mb-3" name="apellido" placeholder="Apellido">
+                        <input type="text" class="form-control mb-3" name="nombre" placeholder="Nombre">
+                        <input type="text" class="form-control mb-3" name="dni" placeholder="DNI">
+                        <br>
+                        <h6>Valorador 3 </h6>
+                        <input type="text" class="form-control mb-3" name="apellido" placeholder="Apellido">
+                        <input type="text" class="form-control mb-3" name="nombre" placeholder="Nombre">
+                        <input type="text" class="form-control mb-3" name="dni" placeholder="DNI">
+                        <br>
+                        <input type="submit" class="btn btn-primary">
+			</div>
+			
+
+		</div>
+
+		<div class="seccion" id="3">
+			<div class="card">
+				<h1>Sección 3</h1>
+				<p> Seccion de Docente </p>
+				<input type="text" class="form-control mb-3" name="apellido" placeholder="Apellido">
+				<input type="text" class="form-control mb-3" name="nombre" placeholder="Nombre">
+				<input type="text" class="form-control mb-3" name="dni" placeholder="DNI">
+				
+			</div>
+		</div>
+
+		<div class="seccion" id="4">
+			<div class="card">
+				<h1>Sección 4</h1>
+				<p> Formulario para CRUD Actas </p>
+			</div>
+		</div>
+
+		<div class="seccion" id="5">
+			<div class="card">
+				<h1>Sección 5</h1>
+				<p> Formulario para CRUD Protocolos </p>
+				
+			</div>
+		</div>
+	</div>
+</div>
+	<script src="app.js"></script>
+
+<table class="tabla">
+    <thead>
+        <tr>
+            <th>Ítem</th>
+            <th>Puntaje</th>
+            <th>Cantidad</th>
+            <th>Aplica</th>
+            <th>No aplicable</th>
+            <th>Total Ítem</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1.1 Ejemplo</td>
+            <td><span class="puntos">5</span></td>
+            <td><input type="number" class="cantidad-input" min="0" /></td>
+            <td>
+                <label>
+                    <input type="checkbox" class="aplica-switch" /> Aplica
+                </label>
+            </td>
+            <td>
+                <label>
+                    <input type="checkbox" class="no-aplica-checkbox" />
+                    No aplicable
+                </label>
+                <textarea class="justificacion-textarea" placeholder="Justifique aquí..." style="display: none;" required></textarea>
+            </td>
+            <td class="total-item"></td>
+        </tr>
+    </tbody>
+</table>
+
+<script src="no_aplica.js"></script>
+</body>
+</html>
